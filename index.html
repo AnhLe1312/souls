@@ -1491,7 +1491,7 @@ nav[aria-label="Main"]{animation:navIn .8s cubic-bezier(.2,.7,.2,1) both}
                   <div class="ageKey"><div>Under 15 <b>23.3%</b></div><div>15–64 <b>67.4%</b></div><div>65+ <b>9.3%</b></div></div>
                   <div class="vnLinks"><sc-for list="{{ xVnLinks }}" as="l" hint-placeholder-count="2"><a href="{{ l.url }}" target="_blank" rel="noopener noreferrer">{{ l.label }} ↗</a></sc-for></div>
                 </div>
-                <button class="pxGo" onClick="{{ xGo1 }}">Connect the dots <span>→</span></button>
+                <button class="pxGo" onClick="{{ xGo1 }}">See narrative design <span>→</span></button>
               </sc-if>
               <sc-if value="{{ xIsDesign }}" hint-placeholder-val="{{ false }}">
                 <div class="signalCopy"><h2>{{ xDTitle }}</h2><p>{{ xDBody }}</p></div>
@@ -1701,7 +1701,7 @@ class Component extends DCLogic {
     var D = {
       stages: ['Market Immersion', 'Narrative Design', 'Narrative Diffusion', 'Measurement'],
       tabs: [[], [], ['Activation Timeline', 'B2B Partnerships', 'B2C Partnerships'], []],
-      sentences: ['We spot emerging demand by connecting market shifts, regulatory changes, new technology and consumer behavior.', 'We craft your narrative around an unexpected connection between everyday life in Vietnam and what your technology makes possible.', 'We connect technology companies with local institutions, creators and communities.', 'We measure Narrative–Market Fit by tracking how often people tell your story in their own words, without a script.'],
+      sentences: ['We spot emerging demand by connecting market shifts, regulatory changes, new technology and consumer behavior.', 'We design the narrative that connects new technology to everyday life in Vietnam.', 'We connect technology companies with local institutions, creators and communities.', 'We measure Narrative–Market Fit by tracking how often people tell your story in their own words, without a script.'],
       proofs: [[], [], [['100+', 'Domestic institutional networks'], ['400+', 'Global tech creators'], ['50M+', 'Organic impressions generated']], []],
       schedule: [
         ['Institutional presence', 'National forums & industry bodies', 0, 0, 0, 'Join policy discussions and industry forums where local institutions set their priorities.'],
@@ -1737,10 +1737,10 @@ class Component extends DCLogic {
       ],
       streams: [['Market shifts', '#E93B34'], ['Regulatory changes', '#183345'], ['Technology', '#616C75'], ['Consumer behavior', '#9C2414']],
       ideas: [
-        ['Find the tension', 'We look for the gap between what people want and what they’ve learned to put up with.'],
-        ['Frame the opportunity', 'A fresh perspective helps people see how your product could close that gap.'],
-        ['Make the promise tangible', 'Narrative expression lets people see and feel the difference your product makes.'],
-        ['Earn market conviction', 'Trust grows when people help shape your product and tell others why they use it.']
+        ['Understand the reality', 'Every market already has its own beliefs. We start with what people think today, and what is shifting.'],
+        ['Connect the dots', 'We find the hidden connection that gives the technology a new meaning.'],
+        ['Make meaning memorable', 'We distill that meaning into one expression people remember and repeat.'],
+        ['Drive market participation', 'The narrative fits when it no longer belongs to the company, but to the market.']
       ],
       refs: {
         firms: ['Government News · Jun 2026', 'https://cms.baochinhphu.vn/nhan-dien-6-diem-nghen-can-thao-go-de-khoi-thong-nguon-luc-cho-doanh-nghiep-10226071810272207.htm'],
@@ -1914,7 +1914,7 @@ class Component extends DCLogic {
           b.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="'+icon+'"/></svg>';return b};
         ui=self.ndUI={bar:make('div','winBar ndBar'),input:make('input','ndName'),next:control('Next step','M4 12h16m-7-7 7 7-7 7','ndNext'),
           restart:control('Start over','M4 11a8 8 0 1 1 2 7 M4 5v6h6','ndRestart'),hint:make('div','ndHint'),
-          want:make('span','ndLab ndWant','What people want'),accept:make('span','ndLab ndAccept','What they put up with')};
+          want:make('span','ndLab ndWant','Technology'),accept:make('span','ndLab ndAccept','Perception')};
         const f=ui.input;f.type='text';f.maxLength=24;f.placeholder='Your product name';f.autocomplete='off';f.spellcheck=false;f.setAttribute('aria-label','Your product name');f.value=self.brandName||'';
         ui.hint.setAttribute('aria-live','polite');
         ui.bar.append(f,ui.next,ui.restart);sky.append(ui.want,ui.accept,ui.hint,ui.bar)
@@ -2038,10 +2038,10 @@ class Component extends DCLogic {
       self.ndAct=act;
       function say(){
         const s=Math.max(0,self._xChoice),typed=!!(self.brandName||'').trim();
-        const move=coarse?'tap it':'drag it into the gap',text=s===0?(typed?(coarse?'Tap your name to close the gap':'Drag it into the gap'):'Type your product name, then '+move):s===1?'The gap is closed. Next, make it real':s===2?'Drag to turn it around':G.told===0?'Tap the heart to pass it on':G.told<3?'Again. Let them pass it on':'Same product, told in their own way';
+        const move=coarse?'tap it':'drag it into the gap',text=s===0?(typed?(coarse?'Tap your name to close the gap':'Drag it into the gap'):'Type a product name, then '+move):s===1?'The dots are connected. Next, give it a form':s===2?'Drag to turn it around':G.told===0?'Tap the heart to pass it on':G.told<3?'Again. Let them pass it on':'Same product, told in their own way';
         if(ui.hint.textContent!==text)ui.hint.textContent=text;
         next.style.display=s===3&&G.told>=3?'none':'';
-        next.setAttribute('aria-label',['Put it in the gap','Make it tangible','Earn market conviction','Pass it on'][s]);
+        next.setAttribute('aria-label',['Put it in the gap','Make it memorable','Drive participation','Pass it on'][s]);
         next.querySelector('path').setAttribute('d',s===3?'M12 20C4 14 3 10 4 7.500C6 4 10 4 12 8C14 4 18 4 20 7.500C21 10 20 14 12 20Z':'M4 12h16m-7-7 7 7-7 7');
         const xs=el.closest('.xs');if(xs)xs.style.setProperty('--ndp',(s+1)/4)
       }
