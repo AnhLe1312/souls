@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Souls Lab — Partners · Creators</title>
+<script>(function(){
+function scrollToId(id,tries){if(!id){window.scrollTo(0,0);return;}var el=document.getElementById(id);if(el){el.scrollIntoView({block:'start'});}else if((tries||0)<30){setTimeout(function(){scrollToId(id,(tries||0)+1);},100);}}
+window.addEventListener('message',function(e){if(e.data&&e.data.slScroll!==undefined)scrollToId(e.data.slScroll,0);});
+document.addEventListener('click',function(e){
+  var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;
+  var h=a.getAttribute('href')||'';
+  var m=/^(?:\.\/)?([A-Za-z0-9_]+)\.dc\.html(?:#(.*))?$/.exec(h);
+  var solo=window.parent===window;if(m){e.preventDefault();e.stopPropagation();if(solo){var F={"Main": "home.html", "CaseStudies": "case-studies.html", "Company": "company.html", "PartnersCreators": "creators.html"};location.href=(F[m[1]]||'company.html')+(m[1]==='PartnersEnterprise'?'#contact':(m[2]?'#'+m[2]:''));return;}parent.postMessage({slNav:m[1],anchor:m[2]||''},'*');return;}
+  if(/^(https?:|mailto:)/.test(h)){if(solo)return;e.preventDefault();parent.postMessage({slOpen:h},'*');return;}
+  if(h==='#'){e.preventDefault();return;}
+  if(h.charAt(0)==='#'){e.preventDefault();e.stopPropagation();var el=document.getElementById(h.slice(1));if(el)el.scrollIntoView({behavior:'smooth',block:'start'});return;}
+},true);
+})();</script><script src="assets/runtime.js"></script><style>@font-face{font-family:'Jost';font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/font-ab7f34a1.ttf) format('woff2')}@font-face{font-family:'Jost';font-style:italic;font-weight:100 900;font-display:swap;src:url(assets/font-2c79463d.ttf) format('woff2')}@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/font-73e3eb26.ttf) format('woff2')}@font-face{font-family:'Instrument Sans';font-style:italic;font-weight:100 900;font-display:swap;src:url(assets/font-2de07e32.ttf) format('woff2')}</style>
+</head>
+<body>
+<x-dc>
+<helmet>
+
+
+<style>
+body{margin:0;background:#f3f5f7;font-family:'Instrument Sans',system-ui,sans-serif;color:#183345}
+.d{font-family:'Jost',sans-serif;font-weight:300;text-transform:uppercase}
+.wrap{max-width:1512px;margin:0 auto;padding-left:clamp(20px,7.7vw,116px);padding-right:clamp(20px,7.7vw,116px);box-sizing:border-box}
+a{color:#bb2f26}a:hover{color:#9c2414}
+.hero{background:#fff}
+.cta{background:url(assets/91a4dfcb0313.jpg) center/cover no-repeat}
+.ndtbg{background:url(assets/de7623bf8a03.jpg) center bottom/cover no-repeat;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 45%);mask-image:linear-gradient(to bottom,transparent,#000 45%)}
+.glass{background:rgba(255,255,255,.3);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.nl{position:relative;text-decoration:none;color:#183345;font-weight:600;font-size:16px;display:inline-flex;align-items:center;gap:6px;min-height:44px}.nl:hover{color:#183345}.nl::after{content:'';position:absolute;left:0;right:0;bottom:6px;height:2px;background:#bb2f26;transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(0,0,.2,1)}.nl:hover::after,.nl.on::after{transform:scaleX(1)}
+.dd{position:relative}.dd .menu{position:absolute;top:100%;left:-20px;padding-top:8px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .3s cubic-bezier(0,0,.2,1),transform .3s cubic-bezier(0,0,.2,1),visibility .3s}.dd:hover .menu,.dd:focus-within .menu{opacity:1;visibility:visible;transform:none}
+.mi{display:block;padding:14px 16px;text-decoration:none;color:#183345;transition:background .3s cubic-bezier(0,0,.2,1)}.mi:hover{background:#f3f5f7;color:#183345}
+.xp{position:relative}.xp .cn,.xp .pi2{opacity:0;transition:opacity .3s cubic-bezier(0,0,.2,1)}.xp .pi1{transition:opacity .3s cubic-bezier(0,0,.2,1)}.xp:hover .cn,.xp:hover .pi2{opacity:1}.xp:hover .pi1{opacity:0}
+.zoom img.zi{transition:transform .6s cubic-bezier(0,0,.2,1)}.zoom:hover img.zi{transform:scale(1.04)}
+details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}details[open] .chev{transform:rotate(180deg)}.chev{transition:transform .3s cubic-bezier(0,0,.2,1)}
+@keyframes rise{from{opacity:0;transform:translateY(48px)}}@keyframes heroIn{from{opacity:0;transform:translateY(28px)}}@keyframes mq{to{transform:translateX(-50%)}}
+.mq-mask{-webkit-mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent)}
+@media (prefers-reduced-motion:no-preference){.hin{animation:heroIn 1s cubic-bezier(.2,.7,.2,1) both}.hin2{animation-delay:.18s}.hin3{animation-delay:.36s}.mq{animation:mq 32s linear infinite}@supports (animation-timeline:view()){.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 22%}}}
+@media (prefers-reduced-motion:reduce){.nl::after,.dd .menu,.mi,.xp .cn,.xp .pi1,.xp .pi2,.zoom img.zi,.chev{transition:none}}
+@media (max-width:900px){.stack{flex-direction:column !important;align-items:flex-start !important}.g2{grid-template-columns:minmax(0,1fr) !important}}
+</style>
+<style>
+/* Entrance + scroll reveal (works without scroll-driven animation support) */
+@keyframes navIn{from{opacity:0;transform:translateY(-14px)}}
+@keyframes lineIn{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:no-preference){
+nav[aria-label="Main"]{animation:navIn .8s cubic-bezier(.2,.7,.2,1) both}
+.rv-on .rv{animation:none!important;opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv-on .rv.is-in{opacity:1;transform:none}
+.rv-on .rv img[style*="object-fit: cover"]:not(.zi){transition:transform 1.6s cubic-bezier(.2,.7,.2,1),filter 1.6s ease}
+.rv-on .rv:not(.is-in) img[style*="object-fit: cover"]:not(.zi){transform:scale(1.08);filter:saturate(.6)}
+.rv-on .rv-line{transform-origin:left}
+.rv-on .rv.is-in .rv-line,.rv-on .rv-line.is-in{animation:lineIn 1.1s cubic-bezier(.2,.7,.2,1) both}
+}
+</style>
+<style>
+/* Hover states for everything clickable */
+.hb{transition:background-color .25s ease,color .25s ease,border-color .25s ease,box-shadow .25s ease,transform .25s ease}
+.hb img{transition:transform .25s ease,filter .25s ease}
+.hb-red:hover,.hb-red:focus-visible{background:#9c2414!important}
+.hb-white:hover,.hb-white:focus-visible{background:#000!important;color:#fff!important}
+.hb-white:hover img,.hb-white:focus-visible img{filter:brightness(0) invert(1)}
+.hb-outline:hover,.hb-outline:focus-visible{background:#183345!important;color:#fff!important}
+.hb-icon:hover,.hb-icon:focus-visible{border-color:#183345!important;background:#fff!important}
+.hb-glass:hover,.hb-glass:focus-visible{background:rgba(255,255,255,.55)!important}
+.hb-text:hover,.hb-text:focus-visible{color:#bb2f26!important}
+.hb-acc:hover b,.hb-acc:focus-visible b{color:#bb2f26}
+.hb-logo:hover{opacity:.75}
+.hb-sum:hover,.hb-sum:focus-visible{color:#bb2f26}
+.hb-red:hover img,.hb-white:hover img,.btnlink:hover img,.hb-text:hover img{transform:translate(2px,-2px)}
+.hb-icon:hover img,.hb-glass:hover img{transform:scale(1.1)}
+.hb-red:active,.hb-white:active,.hb-outline:active,.hb-icon:active,.hb-glass:active{transform:translateY(1px)}
+@media (prefers-reduced-motion:reduce){.hb,.hb img{transition:none}}
+
+/* Footer on phones */
+@media (max-width:900px){.cta>.g2{padding:96px 20px 40px!important;gap:0!important}.cta>.g2>div{justify-self:start!important;align-items:flex-start!important;text-align:left!important;padding-top:0!important}.cta>.g2>div:last-child{margin-top:36px}.cta .d{font-size:clamp(44px,13vw,78px)!important}}
+</style>
+</helmet>
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 12px"><div style="width: 100%; overflow: hidden; background: #f3f5f7">
+<header class="hero" style="position: relative; color: #183345; padding-bottom: 100px; background-color: transparent; background-image: none">
+  <nav aria-label="Main" style="position: relative; z-index: 20; display: flex; justify-content: space-between; align-items: center; padding: 16px 40px; gap: 24px; flex-wrap: wrap">
+    <a class="hb hb-logo" href="Main.dc.html" aria-label="Souls Lab home" style="display: flex; align-items: center; gap: 6px"><img src="assets/7a524262d1b5.svg" alt="" style="height: 44px; width: 25px; filter: brightness(0) saturate(100%) invert(16%) sepia(25%) saturate(1400%) hue-rotate(165deg) brightness(92%)"><img src="assets/cd6bc37e93a5.svg" alt="" style="height: 24px; width: 120px; filter: brightness(0) saturate(100%) invert(16%) sepia(25%) saturate(1400%) hue-rotate(165deg) brightness(92%)"></a>
+    <div style="display: flex; align-items: center; gap: 36px; flex-wrap: wrap">
+      <a class="nl" href="Main.dc.html">Home</a>
+      
+      
+      <div class="dd">
+        <a class="nl on" href="Company.dc.html" aria-haspopup="true">Company <svg aria-hidden="true" viewBox="0 0 12 12" width="12" height="12"><path d="M2 4 L6 8 L10 4" fill="none" stroke="#183345" stroke-width="1.6"></path></svg></a>
+        <div class="menu">
+          <div style="position: relative; width: 340px; background: #fff; padding: 8px; box-shadow: 0 16px 40px rgba(24,51,69,.18)">
+            <i style="position: absolute; left: -8px; top: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i style="position: absolute; right: -8px; top: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i style="position: absolute; left: -8px; bottom: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i style="position: absolute; right: -8px; bottom: -8px; width: 8px; height: 8px; background: #bb2f26"></i>
+            <a class="mi" href="Company.dc.html"><b style="display: block; font-size: 16px">About</b><span style="font-size: 14px; color: #465c6a">Who we are and how to reach us</span></a><a class="mi" href="CaseStudies.dc.html"><b style="display: block; font-size: 16px">Case studies</b><span style="font-size: 14px; color: #465c6a">How global teams found conviction in Vietnam</span></a>
+            <a class="mi" href="PartnersCreators.dc.html" aria-current="page"><b style="display: block; font-size: 16px">Creator partners</b><span style="font-size: 14px; color: #465c6a">Join the global tech creators network</span></a>
+          </div>
+        </div>
+      </div>
+      <a class="nl" href="https://www.narrativedesignthinking.com/" target="_blank" rel="noopener noreferrer"><span>Narrative Design Thinking</span> </a>
+      <a class="hb hb-red" href="mailto:contact@soulslab.co" style="display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 16px; background: #bb2f26; color: #fff; font-weight: 700; font-size: 16px; text-decoration: none">Get in touch <img src="assets/baae8bb61460.svg" alt="" style="width: 20px; height: 20px"></a>
+    </div>
+  </nav>
+  <div class="wrap" style="padding-top: 110px; display: flex; flex-direction: column; gap: 28px">
+    <div class="hin" style="display: flex; gap: 8px"></div>
+    <h1 class="d hin" style="margin: 0; font-size: clamp(48px,5.4vw,82px); line-height: 1.15; font-weight: 300; letter-spacing: -2px; max-width: 1000px">Global tech creators network</h1>
+    <p class="hin hin2" style="margin: 0; font-size: 22px; line-height: 1.5; max-width: 660px; color: #465c6a">Join a global network of tech creators bringing emerging technologies to new audiences through original content, local perspectives, and trusted communities.</p>
+    <div class="hin hin3" style="display: flex; gap: 12px; flex-wrap: wrap"><a class="hb hb-red" href="mailto:contact@soulslab.co" style="display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 18px; background: #bb2f26; color: #fff; font-weight: 700; font-size: 18px; text-decoration: none">Join the network <img src="assets/baae8bb61460.svg" alt="" style="width: 24px; height: 24px"></a></div>
+  </div>
+</header>
+<section style="margin-top: -80px; position: relative; z-index: 2; display: flex; justify-content: center; gap: 24px; padding: 0 40px; flex-wrap: wrap"><figure class="rv" style="margin: 0; flex: 0 0 220px; background: #fff; padding: 12px 12px 16px; transform: rotate(-4deg); box-shadow: 0 18px 40px rgba(24,51,69,.25)"><img src="assets/86fa63c5a023.jpg" alt="Screenshot of a post by SharpEdge on Coin98 Private Mode" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; outline: 1px solid #dfe5e9; outline-offset: -1px"><figcaption class="d" style="margin-top: 12px; font-size: 16px; text-align: center; font-weight: 400">founder stories</figcaption></figure><figure class="rv" style="margin: 0; flex: 0 0 220px; background: #fff; padding: 12px 12px 16px; transform: rotate(3deg); box-shadow: 0 18px 40px rgba(24,51,69,.25)"><img src="assets/071d4fea3cef.jpg" alt="Screenshot of a post by rudolphhh on Coin98 Private Mode" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; outline: 1px solid #dfe5e9; outline-offset: -1px"><figcaption class="d" style="margin-top: 12px; font-size: 16px; text-align: center; font-weight: 400">technology reviews</figcaption></figure><figure class="rv" style="margin: 0; flex: 0 0 220px; background: #fff; padding: 12px 12px 16px; transform: rotate(-2deg); box-shadow: 0 18px 40px rgba(24,51,69,.25)"><img src="assets/98542cae203d.jpg" alt="Screenshot of a post by sammylivin59 on Newton Protocol" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; outline: 1px solid #dfe5e9; outline-offset: -1px"><figcaption class="d" style="margin-top: 12px; font-size: 16px; text-align: center; font-weight: 400">community amas</figcaption></figure><figure class="rv" style="margin: 0; flex: 0 0 220px; background: #fff; padding: 12px 12px 16px; transform: rotate(4deg); box-shadow: 0 18px 40px rgba(24,51,69,.25)"><img src="assets/37153e15ecf2.jpg" alt="Screenshot of a post by Whitney on Newton Network" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; outline: 1px solid #dfe5e9; outline-offset: -1px"><figcaption class="d" style="margin-top: 12px; font-size: 16px; text-align: center; font-weight: 400">event coverage</figcaption></figure><figure class="rv" style="margin: 0; flex: 0 0 220px; background: #fff; padding: 12px 12px 16px; transform: rotate(-3deg); box-shadow: 0 18px 40px rgba(24,51,69,.25)"><img src="assets/4061b8ec7dec.jpg" alt="Screenshot of a post by MDeecrypt on Coin98 and ADI Chain" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; outline: 1px solid #dfe5e9; outline-offset: -1px"><figcaption class="d" style="margin-top: 12px; font-size: 16px; text-align: center; font-weight: 400">Short-form videos</figcaption></figure></section>
+<section class="wrap" style="padding-top: 140px; padding-bottom: 120px; display: flex; flex-direction: column; gap: 64px">
+  <h2 class="d" style="margin: 0; font-size: clamp(40px,4.2vw,60px); line-height: 1.3; letter-spacing: -2px">How it works</h2>
+  <ol class="g2" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px">
+    <li class="rv" style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #c9d2d8; padding-top: 24px"><h3 style="margin: 0; font-size: 28px; font-weight: 400; line-height: 1.2"><span style="color: #bb2f26; margin-right: 12px">01</span>Pick a campaign</h3><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #465c6a">See briefs from the global emerging-tech brands entering Vietnam, and what each one needs.</p></li>
+    <li class="rv" style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #c9d2d8; padding-top: 24px"><h3 style="margin: 0; font-size: 28px; font-weight: 400; line-height: 1.2"><span style="color: #bb2f26; margin-right: 12px">02</span>Create it your way</h3><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #465c6a">Film, write or host in your own voice for your own community.</p></li>
+    <li class="rv" style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #c9d2d8; padding-top: 24px"><h3 style="margin: 0; font-size: 28px; font-weight: 400; line-height: 1.2"><span style="color: #bb2f26; margin-right: 12px">03</span>Measure what moves</h3><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #465c6a">Track your performance and unlock paid collaborations.</p></li>
+  </ol>
+</section>
+<section class="wrap" style="padding-top: 40px; padding-bottom: 120px; display: flex; flex-direction: column; gap: 64px">
+  <div class="rv" style="display: flex; flex-direction: column; gap: 20px"><h2 class="d" style="margin: 0; font-size: clamp(40px,4.2vw,60px); line-height: 1.3; letter-spacing: -2px">Made by the network</h2><p style="margin: 0; font-size: 22px; color: #465c6a">Technology through the eyes of our creators.</p></div>
+  
+<div class="g2" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start"><div style="display: flex; flex-direction: column; gap: 24px"><a class="xp rv" href="https://x.com/p_riestess7/status/2031312665490894996" target="_blank" rel="noopener noreferrer" style="background: #ebeff2; padding: 24px; display: flex; flex-direction: column; gap: 16px; text-decoration: none; color: #183345; font-family: 'Instrument Sans',system-ui,sans-serif">
+          <i class="cn" style="position: absolute; left: -8px; top: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i class="cn" style="position: absolute; right: -8px; top: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i class="cn" style="position: absolute; left: -8px; bottom: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i class="cn" style="position: absolute; right: -8px; bottom: -8px; width: 8px; height: 8px; background: #bb2f26"></i>
+          <div style="display: flex; justify-content: space-between; align-items: flex-start"><div style="display: flex; gap: 12px; align-items: center"><img src="assets/dfd4b66bdab7.jpg" alt="" style="width: 48px; height: 48px; border-radius: 24px; object-fit: cover"><div><b style="font-size: 18px; line-height: 26px; display: block">Beaulah</b><span style="font-size: 14px; line-height: 20px; color: #616c75">@P_riestess7 • Mar 10, 2026</span></div></div><img src="assets/39fb4ae3cc30.svg" alt="X" style="width: 28px; height: 28px"></div>
+          <p style="margin: 0; font-size: 16px; line-height: 24px"><b style="font-weight: 600">Mission Safer Web3 With Newton Protocol</b><br><br>“Your money or your life?” Traditional robbers ask permission to steal your assets. Decentralized blockchains? They’re permissionless.</p>
+          <div style="position: relative; aspect-ratio: 5 / 2; overflow: hidden; border-radius: 12px"><img src="assets/20e4cbcecdbe.jpg" alt="Article cover: Mission Safer Web3 with Newton" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+          <div style="display: flex; gap: 20px; font-size: 14px; line-height: 20px; color: #616c75"><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/82f40436bc9b.svg" alt="Replies" style="width: 16px; height: 16px">67</span><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/9e1bfc8aa373.svg" alt="Reposts" style="width: 16px; height: 16px">30</span><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/c78f5c69ca8f.svg" alt="Likes" style="width: 16px; height: 16px">144</span><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/996439a2db8e.svg" alt="Views" style="width: 16px; height: 16px">29.9K</span></div>
+        </a><a class="xp rv" href="https://x.com/deybola_w3/status/2052661770553032845" target="_blank" rel="noopener noreferrer" style="background: #ebeff2; padding: 24px; display: flex; flex-direction: column; gap: 16px; text-decoration: none; color: #183345; font-family: 'Instrument Sans',system-ui,sans-serif">
+          <i class="cn" style="position: absolute; left: -8px; top: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i class="cn" style="position: absolute; right: -8px; top: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i class="cn" style="position: absolute; left: -8px; bottom: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i class="cn" style="position: absolute; right: -8px; bottom: -8px; width: 8px; height: 8px; background: #bb2f26"></i>
+          <div style="display: flex; justify-content: space-between; align-items: flex-start"><div style="display: flex; gap: 12px; align-items: center"><img src="assets/2c45f5803e70.jpg" alt="" style="width: 48px; height: 48px; border-radius: 24px; object-fit: cover"><div><b style="font-size: 18px; line-height: 26px; display: block">Deybola</b><span style="font-size: 14px; line-height: 20px; color: #616c75">@Deybola_w3 • May 8, 2026</span></div></div><img src="assets/39fb4ae3cc30.svg" alt="X" style="width: 28px; height: 28px"></div>
+          <p style="margin: 0; font-size: 16px; line-height: 24px"><b style="font-weight: 600">Privacy Without Compromise: How Coin98 Private Mode Changes On-Chain Security</b></p>
+          <div style="position: relative; aspect-ratio: 5 / 2; overflow: hidden; border-radius: 12px"><img src="assets/530de91e01f6.jpg" alt="Article cover: Coin98 Private Mode, on-chain privacy without slowing you down" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+          <div style="display: flex; gap: 20px; font-size: 14px; line-height: 20px; color: #616c75"><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/82f40436bc9b.svg" alt="Replies" style="width: 16px; height: 16px">69</span><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/9e1bfc8aa373.svg" alt="Reposts" style="width: 16px; height: 16px">3</span><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/c78f5c69ca8f.svg" alt="Likes" style="width: 16px; height: 16px">83</span><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/996439a2db8e.svg" alt="Views" style="width: 16px; height: 16px">6.4K</span></div>
+        </a></div><div style="display: flex; flex-direction: column; gap: 24px"><a class="xp rv" href="https://x.com/web3_whale001/status/2053015789024747831" target="_blank" rel="noopener noreferrer" style="background: #ebeff2; padding: 24px; display: flex; flex-direction: column; gap: 16px; text-decoration: none; color: #183345; font-family: 'Instrument Sans',system-ui,sans-serif">
+          <i class="cn" style="position: absolute; left: -8px; top: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i class="cn" style="position: absolute; right: -8px; top: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i class="cn" style="position: absolute; left: -8px; bottom: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i class="cn" style="position: absolute; right: -8px; bottom: -8px; width: 8px; height: 8px; background: #bb2f26"></i>
+          <div style="display: flex; justify-content: space-between; align-items: flex-start"><div style="display: flex; gap: 12px; align-items: center"><img src="assets/c0c8a17fa9f1.jpg" alt="" style="width: 48px; height: 48px; border-radius: 24px; object-fit: cover"><div><b style="font-size: 18px; line-height: 26px; display: block">web3 whale</b><span style="font-size: 14px; line-height: 20px; color: #616c75">@web3_whale001 • May 9, 2026</span></div></div><img src="assets/39fb4ae3cc30.svg" alt="X" style="width: 28px; height: 28px"></div>
+          <p style="margin: 0; font-size: 16px; line-height: 24px">Stop trading in a glass box<br><br>With Coin98 Private Mode, powered by @HoudiniSwap, you can finally swap and send like a ghost.<br><br>No bots, no trackers, just pure stealth and top tier speed.<br><br>Your moves, your business.</p>
+          <div style="position: relative; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 12px"><img src="assets/d503de850e20.jpg" alt="Video still of the creator speaking to camera" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><span style="position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 48px; height: 48px; border-radius: 24px; background: rgba(0,0,0,.35); backdrop-filter: blur(4px); display: grid; place-items: center"><img class="pi1" src="assets/68203fdcf666.svg" alt="" style="width: 16px; height: 16px; grid-area: 1 / 1"><svg class="pi2" aria-hidden="true" viewBox="0 0 16 16" width="16" height="16" style="grid-area: 1 / 1"><path d="M5 11 L11 5 M6 5 H11 V10" fill="none" stroke="#fff" stroke-width="1.6"></path></svg></span></div>
+          <div style="display: flex; gap: 20px; font-size: 14px; line-height: 20px; color: #616c75"><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/82f40436bc9b.svg" alt="Replies" style="width: 16px; height: 16px">40</span><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/9e1bfc8aa373.svg" alt="Reposts" style="width: 16px; height: 16px">3</span><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/c78f5c69ca8f.svg" alt="Likes" style="width: 16px; height: 16px">53</span><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/996439a2db8e.svg" alt="Views" style="width: 16px; height: 16px">3.5K</span></div>
+        </a></div><div style="display: flex; flex-direction: column; gap: 24px"><a class="xp rv" href="https://x.com/Basicmoneybd/status/2070111266501431367" target="_blank" rel="noopener noreferrer" style="background: #ebeff2; padding: 24px; display: flex; flex-direction: column; gap: 16px; text-decoration: none; color: #183345; font-family: 'Instrument Sans',system-ui,sans-serif">
+          <i class="cn" style="position: absolute; left: -8px; top: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i class="cn" style="position: absolute; right: -8px; top: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i class="cn" style="position: absolute; left: -8px; bottom: -8px; width: 8px; height: 8px; background: #bb2f26"></i><i class="cn" style="position: absolute; right: -8px; bottom: -8px; width: 8px; height: 8px; background: #bb2f26"></i>
+          <div style="display: flex; justify-content: space-between; align-items: flex-start"><div style="display: flex; gap: 12px; align-items: center"><img src="assets/0fcd7a2e4d20.jpg" alt="" style="width: 48px; height: 48px; border-radius: 24px; object-fit: cover"><div><b style="font-size: 18px; line-height: 26px; display: block">Basic Money BD</b><span style="font-size: 14px; line-height: 20px; color: #616c75">@Basicmoneybd • Jun 25, 2026</span></div></div><img src="assets/39fb4ae3cc30.svg" alt="X" style="width: 28px; height: 28px"></div>
+          <p style="margin: 0; font-size: 16px; line-height: 24px">The future of blockchain adoption won’t be driven by speculation alone.<br><br>Payments, stablecoins, and Real-World Assets (RWAs) are becoming the foundation of the next growth phase.<br><br>That’s why the integration of @ADIChain_ into @coin98_wallet is an exciting step forward.<br><br>#TheFutureStartsOnchain</p>
+          <div style="position: relative; aspect-ratio: 900 / 502; overflow: hidden; border-radius: 12px"><img src="assets/8ffa9476fd3f.jpg" alt="The Future Starts Onchain artwork by Basic Money BD" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+          <div style="display: flex; gap: 20px; font-size: 14px; line-height: 20px; color: #616c75"><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/82f40436bc9b.svg" alt="Replies" style="width: 16px; height: 16px">8</span><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/9e1bfc8aa373.svg" alt="Reposts" style="width: 16px; height: 16px">1</span><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/c78f5c69ca8f.svg" alt="Likes" style="width: 16px; height: 16px">11</span><span style="display: inline-flex; gap: 4px; align-items: center"><img src="assets/996439a2db8e.svg" alt="Views" style="width: 16px; height: 16px">20.3K</span></div>
+        </a></div></div>
+</section>
+<section id="join" class="wrap" style="padding-top: 40px; padding-bottom: 160px; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 64px">
+  <div class="rv"><h2 class="d" style="margin: 0; font-size: clamp(40px,4.2vw,60px); line-height: 1.3; letter-spacing: -2px">Before you start</h2></div>
+  <div>
+    <details class="rv" style="border-bottom: 1px solid #c9d2d8"><summary class="hb hb-sum" style="cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 0; min-height: 44px; font-size: 22px; font-weight: 600">Do I need to be based in Vietnam?<img class="chev" src="assets/c728d58a523d.svg" alt="" style="width: 20px; height: 20px"></summary><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.5; color: #465c6a">We work with creators across multiple countries. Campaign eligibility depends on the target market, language, and audience.</p></details>
+    <details class="rv" style="border-bottom: 1px solid #c9d2d8"><summary class="hb hb-sum" style="cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 0; min-height: 44px; font-size: 22px; font-weight: 600">What kind of creators do you work with?<img class="chev" src="assets/c728d58a523d.svg" alt="" style="width: 20px; height: 20px"></summary><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.5; color: #465c6a">We welcome creators covering AI, Web3, fintech, startups, and emerging technologies across different content formats.</p></details>
+    <details class="rv" style="border-bottom: 1px solid #c9d2d8"><summary class="hb hb-sum" style="cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 0; min-height: 44px; font-size: 22px; font-weight: 600">How do payments work?<img class="chev" src="assets/c728d58a523d.svg" alt="" style="width: 20px; height: 20px"></summary><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.5; color: #465c6a">Compensation, deliverables, and payment terms are agreed upon before each campaign begins.</p></details>
+    <details class="rv" style="border-bottom: 1px solid #c9d2d8"><summary class="hb hb-sum" style="cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 0; min-height: 44px; font-size: 22px; font-weight: 600">How are creators selected?<img class="chev" src="assets/c728d58a523d.svg" alt="" style="width: 20px; height: 20px"></summary><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.5; color: #465c6a">We consider content quality, subject expertise, audience relevance, and engagement.</p></details>
+    <div style="padding-top: 40px"><a class="hb hb-red" href="mailto:contact@soulslab.co" style="display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 18px; background: #bb2f26; color: #fff; font-weight: 700; font-size: 18px; text-decoration: none">Join the network <img src="assets/baae8bb61460.svg" alt="" style="width: 24px; height: 24px"></a></div>
+  </div>
+</section>
+<!-- CTA + FOOTER -->
+
+</div><footer id="cta" class="cta" style="font-family: 'Instrument Sans',system-ui,sans-serif; background: url(assets/91a4dfcb0313.jpg) center/cover no-repeat; min-height: 880px; color: #f2f2f2; display: flex; flex-direction: column; justify-content: space-between; margin: 0px; width: 100%; box-sizing: border-box; margin: 0px; box-sizing: border-box; width: 100%">
+  <div class="g2" style="flex: 1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding: 160px 111px 40px">
+    <div style="justify-self: end; text-align: right; display: flex; flex-direction: column; align-items: flex-end; gap: 24px">
+      <p class="d" style="font-family: 'Jost',sans-serif; font-weight: 300; text-transform: uppercase; margin: 0; font-size: 78px; line-height: 1.2; max-width: 412px; letter-spacing: -2px">Ideas shape products</p>
+      <a class="hb hb-white" href="mailto:contact@soulslab.co" style="display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 16px; background: #fff; color: #9c2414; font-weight: 700; font-size: 18px; text-decoration: none">Work with us now <img src="assets/b7a1acd462b6.svg" alt="" style="width: 24px; height: 24px"></a>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 4px; padding-top: 187px">
+      <p class="d" style="font-family: 'Jost',sans-serif; font-weight: 300; text-transform: uppercase; margin: 0; font-size: 78px; line-height: 1.2; color: #ff6a5c; letter-spacing: -2px">But</p>
+      <p class="d" style="font-family: 'Jost',sans-serif; font-weight: 300; text-transform: uppercase; margin: 0; font-size: 78px; line-height: 1.2; width: min-content; letter-spacing: -2px">Narratives shape belief</p>
+    </div>
+  </div>
+  <div style="display: flex; justify-content: space-between; align-items: flex-end; padding: 40px; gap: 20px; flex-wrap: wrap">
+    <div style="display: flex; flex-direction: column; gap: 16px">
+      <div style="display: flex; align-items: center; gap: 6px"><img src="assets/7a524262d1b5.svg" alt="" style="height: 44px; width: 25px"><img src="assets/cd6bc37e93a5.svg" alt="Souls Lab" style="height: 24px; width: 120px"></div>
+      
+    </div>
+    <div style="display: flex; gap: 20px">
+      <a class="hb hb-glass" href="https://soulslabs.substack.com/" target="_blank" rel="noopener noreferrer" aria-label="Substack" style="color: #bb2f26; width: 48px; height: 48px; background: rgba(255,255,255,.3); display: grid; place-items: center"><img src="assets/0a3fa18b9e25.svg" alt="" style="width: 24px; height: 24px"></a>
+      <a class="hb hb-glass" href="https://x.com/SoulsLabs" target="_blank" rel="noopener noreferrer" aria-label="X" style="color: #bb2f26; width: 48px; height: 48px; background: rgba(255,255,255,.3); display: grid; place-items: center"><img src="assets/19575f90b32d.svg" alt="" style="width: 24px; height: 24px"></a>
+      <a class="hb hb-glass" href="https://www.linkedin.com/company/souls-lab" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" style="color: #bb2f26; width: 48px; height: 48px; background: rgba(255,255,255,.3); display: grid; place-items: center"><img src="assets/57193e9e8d5e.svg" alt="" style="width: 24px; height: 24px"></a>
+    </div>
+  </div>
+</footer></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4000}}'>
+class Component extends DCLogic {
+  rvMount() {
+    var self = this;
+    try {
+      if (!window.IntersectionObserver || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var root = document.documentElement;
+      var skip = function (el) { var s = el.closest('section'); return !!(s && s.querySelector('.gnav')) && !el.classList.contains('rv'); };
+      var targets = [];
+      document.querySelectorAll('section h2, section h3, footer h2, footer .d').forEach(function (el) {
+        if (!el.closest('.rv') && !el.closest('nav') && !skip(el)) el.classList.add('rv');
+      });
+      document.querySelectorAll('section *').forEach(function (el) {
+        var p = el.parentElement;
+        if (!p || el.closest('.rv') || skip(el) || el.tagName === 'SCRIPT' || el.tagName === 'STYLE') return;
+        var d = getComputedStyle(p).display;
+        if ((d === 'grid' || d === 'inline-grid') && p.children.length <= 8 && !p.closest('svg') && !p.closest('.rv') && !p.closest('[aria-label="Clients"]')) el.classList.add('rv');
+      });
+      document.querySelectorAll('.rv').forEach(function (el) {
+        if (el.closest('header.hero') && el.closest('.hin')) return;
+        var sib = el.parentElement ? Array.prototype.filter.call(el.parentElement.children, function (c) { return c.classList.contains('rv'); }) : [];
+        var i = Math.min(sib.indexOf(el), 5);
+        if (i > 0) el.style.transitionDelay = (i * 0.09) + 's';
+        targets.push(el);
+      });
+      root.classList.add('rv-on');
+      this.rvIO = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); self.rvIO.unobserve(e.target); } });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      targets.forEach(function (el) { self.rvIO.observe(el); });
+      this.rvT = setTimeout(function () { targets.forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < innerHeight && r.bottom > 0) el.classList.add('is-in'); }); }, 1800);
+    } catch (e) { document.documentElement.classList.remove('rv-on'); }
+  }
+  rvUnmount() { try { this.rvIO && this.rvIO.disconnect(); clearTimeout(this.rvT); } catch (e) {} }
+  componentDidMount() { this.rvMount(); }
+  componentWillUnmount() { this.rvUnmount(); }
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
