@@ -28,6 +28,11 @@ document.addEventListener('click',function(e){
   if(h.charAt(0)==='#'){e.preventDefault();e.stopPropagation();var el=document.getElementById(h.slice(1));if(el)el.scrollIntoView({behavior:'smooth',block:'start'});return;}
 },true);
 })();</script><script src="assets/runtime.js"></script><style>@font-face{font-family:'Jost';font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/font-ab7f34a1.ttf) format('woff2')}@font-face{font-family:'Jost';font-style:italic;font-weight:100 900;font-display:swap;src:url(assets/font-2c79463d.ttf) format('woff2')}@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/font-73e3eb26.ttf) format('woff2')}@font-face{font-family:'Instrument Sans';font-style:italic;font-weight:100 900;font-display:swap;src:url(assets/font-2de07e32.ttf) format('woff2')}</style>
+<script>document.addEventListener('click',function(e){
+  var b=e.target&&e.target.closest?e.target.closest('[data-tst]'):null;if(!b)return;
+  var f=Array.from(b.parentNode.querySelectorAll('.tst')),i=f.findIndex(function(x){return x.classList.contains('on')});
+  var n=(i+Number(b.dataset.tst)+f.length)%f.length;f.forEach(function(x,k){x.classList.toggle('on',k===n)});
+});</script>
 </head>
 <body>
 <x-dc>
@@ -37,6 +42,7 @@ document.addEventListener('click',function(e){
 <style>
 body{margin:0;background:#f3f5f7;font-family:'Instrument Sans',system-ui,sans-serif;color:#183345}
 .d{font-family:'Jost',sans-serif;font-weight:300;text-transform:uppercase}
+.tsts{flex:1;min-width:0;display:grid;align-items:center}.tst{grid-area:1/1;margin:0;display:flex;flex-direction:column;align-items:center;gap:20px;text-align:center;opacity:0;visibility:hidden;transition:opacity .3s cubic-bezier(0,0,.2,1),visibility .3s}.tst.on{opacity:1;visibility:visible}@media (prefers-reduced-motion:reduce){.tst{transition:none}}@media (max-width:700px){div:has(>.tsts){flex-wrap:wrap;justify-content:center;gap:24px 12px !important}.tsts{order:-1;flex:1 1 100%;align-items:start}}
 .wrap{max-width:1512px;margin:0 auto;padding-left:clamp(20px,7.7vw,116px);padding-right:clamp(20px,7.7vw,116px);box-sizing:border-box}
 a{color:#bb2f26}a:hover{color:#9c2414}
 .hero{background:#fff}
@@ -155,13 +161,25 @@ nav[aria-label="Main"]{animation:navIn .8s cubic-bezier(.2,.7,.2,1) both}
         </a></div></div>
   
 <div style="font-family: 'Instrument Sans',system-ui,sans-serif; color: #183345; display: flex; gap: clamp(20px,5vw,80px); align-items: center; padding: 24px clamp(0px,5vw,80px)">
-      <button class="hb hb-icon" aria-label="Previous testimonial" style="flex: none; width: 44px; height: 44px; border: 1.5px solid #dfdfdf; background: none; display: grid; place-items: center; cursor: pointer"><img src="assets/fb3fa5f19a41.svg" alt="" style="width: 24px; height: 24px"></button>
-      <figure class="rv" style="margin: 0; flex: 1; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
-        <img src="assets/0fc78ede44ea.jpg" alt="" style="width: 60px; height: 60px; border-radius: 30px; object-fit: cover">
-        <blockquote style="margin: 0; font-size: clamp(22px,2.2vw,32px); line-height: 1.5">Souls Lab helped us build a strong presence in Vietnam from zero, connect with the right partners, and find a story that genuinely resonated with the market.</blockquote>
-        <figcaption style="font-size: clamp(18px,1.9vw,28px); color: #5d6f7a">Mohammad · Managing Director of Newton Labs</figcaption>
-      </figure>
-      <button class="hb hb-icon" aria-label="Next testimonial" style="flex: none; width: 44px; height: 44px; border: 1.5px solid #dfdfdf; background: none; display: grid; place-items: center; cursor: pointer"><img src="assets/3cffee40e63d.svg" alt="" style="width: 24px; height: 24px"></button>
+      <button class="hb hb-icon" aria-label="Previous testimonial" data-tst="-1" style="flex: none; width: 44px; height: 44px; border: 1.5px solid #dfdfdf; background: none; display: grid; place-items: center; cursor: pointer"><img src="assets/fb3fa5f19a41.svg" alt="" style="width: 24px; height: 24px"></button>
+      <div class="rv tsts" aria-live="polite">
+        <figure class="tst on">
+          <img src="assets/0fc78ede44ea.jpg" alt="Newton Labs" style="width: 60px; height: 60px; border-radius: 30px; object-fit: cover">
+          <blockquote style="margin: 0; font-size: clamp(22px,2.2vw,32px); line-height: 1.5">Souls Lab helped us build a strong presence in Vietnam from zero, connect with the right partners, and find a story that genuinely resonated with the market.</blockquote>
+          <figcaption style="font-size: clamp(18px,1.9vw,28px); color: #5d6f7a">Mohammad · Managing Director of Newton Labs</figcaption>
+        </figure>
+        <figure class="tst">
+          <img src="assets/client-superteam.png" alt="Superteam Vietnam" style="width: 60px; height: 60px; border-radius: 30px; object-fit: cover">
+          <blockquote style="margin: 0; font-size: clamp(22px,2.2vw,32px); line-height: 1.5">Souls Lab reshaped our narrative from the ground up, helping us attract the founders, ecosystem partners, and institutional stakeholders we wanted to reach.</blockquote>
+          <figcaption style="font-size: clamp(18px,1.9vw,28px); color: #5d6f7a">Lynn Nguyen · Country Lead of Superteam Vietnam (Solana)</figcaption>
+        </figure>
+        <figure class="tst">
+          <img src="assets/client-nuvei.png" alt="Nuvei" style="width: 60px; height: 60px; border-radius: 30px; object-fit: cover; box-sizing: border-box; border: 1px solid #dfdfdf">
+          <blockquote style="margin: 0; font-size: clamp(22px,2.2vw,32px); line-height: 1.5">Souls Lab is a female-led team in Vietnam that brings storytelling techniques to amplify your project’s local market expansion - going beyond traditional market-entry approaches in a uniquely soul-connected way that truly touches the heart.</blockquote>
+          <figcaption style="font-size: clamp(18px,1.9vw,28px); color: #5d6f7a">Alice Truong · Vice President Commercial of Nuvei</figcaption>
+        </figure>
+      </div>
+      <button class="hb hb-icon" aria-label="Next testimonial" data-tst="1" style="flex: none; width: 44px; height: 44px; border: 1.5px solid #dfdfdf; background: none; display: grid; place-items: center; cursor: pointer"><img src="assets/3cffee40e63d.svg" alt="" style="width: 24px; height: 24px"></button>
     </div></section>
 
 <!-- NEW · FEATURED STORY + STORY GRID + CTA BANNER (Figma Test-claude 13:396) -->
