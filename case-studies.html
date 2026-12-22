@@ -3,7 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Souls Lab — Case studies</title>
+<title>Case Studies | Souls Lab</title>
+<meta name="description" content="How Souls Lab helped Superteam Vietnam, Newton Labs, Coin98, FlowX and WISE HCMC+ 2026 earn trust, build partnerships and grow adoption in Vietnam.">
+<link rel="canonical" href="https://www.soulslab.co/case-studies">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Souls Lab">
+<meta property="og:title" content="Case Studies | Souls Lab">
+<meta property="og:description" content="How Souls Lab helped Superteam Vietnam, Newton Labs, Coin98, FlowX and WISE HCMC+ 2026 earn trust, build partnerships and grow adoption in Vietnam.">
+<meta property="og:url" content="https://www.soulslab.co/case-studies">
+<meta name="twitter:card" content="summary">
 <script>(function(){
 function scrollToId(id,tries){if(!id){window.scrollTo(0,0);return;}var el=document.getElementById(id);if(el){el.scrollIntoView({block:'start'});}else if((tries||0)<30){setTimeout(function(){scrollToId(id,(tries||0)+1);},100);}}
 window.addEventListener('message',function(e){if(e.data&&e.data.slScroll!==undefined)scrollToId(e.data.slScroll,0);});
@@ -11,7 +20,7 @@ document.addEventListener('click',function(e){
   var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;
   var h=a.getAttribute('href')||'';
   var m=/^(?:\.\/)?([A-Za-z0-9_]+)\.dc\.html(?:#(.*))?$/.exec(h);
-  var solo=window.parent===window;if(m){e.preventDefault();e.stopPropagation();if(solo){var F={"Main": "home.html", "CaseStudies": "case-studies.html", "Company": "company.html", "PartnersCreators": "creators.html"};location.href=(F[m[1]]||'company.html')+(m[1]==='PartnersEnterprise'?'#contact':(m[2]?'#'+m[2]:''));return;}parent.postMessage({slNav:m[1],anchor:m[2]||''},'*');return;}
+  var solo=window.parent===window;if(m){e.preventDefault();e.stopPropagation();if(solo){var F={"Main": "/", "CaseStudies": "/case-studies", "Company": "/company", "PartnersCreators": "/creators"};location.href=(F[m[1]]||'/company')+(m[1]==='PartnersEnterprise'?'#contact':(m[2]?'#'+m[2]:''));return;}parent.postMessage({slNav:m[1],anchor:m[2]||''},'*');return;}
   if(/^(https?:|mailto:)/.test(h)){if(solo)return;e.preventDefault();parent.postMessage({slOpen:h},'*');return;}
   if(h==='#'){e.preventDefault();return;}
   if(h.charAt(0)==='#'){e.preventDefault();e.stopPropagation();var el=document.getElementById(h.slice(1));if(el)el.scrollIntoView({behavior:'smooth',block:'start'});return;}
