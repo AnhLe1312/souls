@@ -93,15 +93,99 @@ nav[aria-label="Main"]{animation:navIn .8s cubic-bezier(.2,.7,.2,1) both}
 .hb-red:active,.hb-white:active,.hb-outline:active,.hb-icon:active,.hb-glass:active{transform:translateY(1px)}
 @media (prefers-reduced-motion:reduce){.hb,.hb img{transition:none}}
 
-/* Footer on phones */
-@media (max-width:900px){.cta>.g2{padding:96px 20px 40px!important;gap:0!important}.cta>.g2>div{justify-self:start!important;align-items:flex-start!important;text-align:left!important;padding-top:0!important}.cta>.g2>div:last-child{margin-top:36px}.cta .d{font-size:clamp(44px,13vw,78px)!important}}
+/* Footer on tablets (phones use the phone footer below) */
+@media (min-width:761px) and (max-width:900px){.cta>.g2{padding:96px 20px 40px!important;gap:0!important}.cta>.g2>div{justify-self:start!important;align-items:flex-start!important;text-align:left!important;padding-top:0!important}.cta>.g2>div:last-child{margin-top:36px}.cta .d{font-size:clamp(44px,13vw,78px)!important}}
+
+/* ===== Phone layout (≤760px): smaller type + tighter spacing ===== */
+.mnav{display:none}
+@media (max-width:760px){
+.wrap{padding-left:20px!important;padding-right:20px!important}
+/* nav */
+nav[aria-label="Main"]{padding:12px 20px!important;flex-wrap:nowrap!important}
+nav[aria-label="Main"] .hb-logo img:first-child{height:34px!important;width:19px!important}
+nav[aria-label="Main"] .hb-logo img:last-child{height:18px!important;width:92px!important}
+.dnav{display:none!important}
+.mnav{display:block}
+.mnav summary{list-style:none;cursor:pointer;width:44px;height:44px;display:grid;place-items:center;margin-right:-10px}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav .mi-close,.mnav[open] .mi-open{display:none}.mnav[open] .mi-close{display:block}
+.mnav .mpanel{position:absolute;left:20px;right:20px;top:68px;background:#fff;padding:8px;display:flex;flex-direction:column;box-shadow:0 16px 40px rgba(24,51,69,.18);z-index:30}
+.mnav .mpanel>i{position:absolute;width:8px;height:8px;background:#bb2f26}
+.mnav .mpanel>i:nth-child(1){left:-8px;top:-8px}.mnav .mpanel>i:nth-child(2){right:-8px;top:-8px}.mnav .mpanel>i:nth-child(3){left:-8px;bottom:-8px}.mnav .mpanel>i:nth-child(4){right:-8px;bottom:-8px}
+.mnav .mpanel a{display:flex;align-items:center;min-height:48px;padding:0 16px;color:#183345;font-weight:600;font-size:16px;text-decoration:none}
+.mnav .mpanel a[aria-current]{color:#bb2f26}
+.mnav .mpanel a.mcta{margin-top:8px;justify-content:center;gap:8px;background:#bb2f26;color:#fff;font-weight:700}
+/* type + rhythm */
+section.wrap{padding-top:56px!important;padding-bottom:56px!important;gap:32px!important}
+h1.d{font-size:40px!important;letter-spacing:-1px!important;line-height:1.15!important}
+h2.d,p[style*="font-size: 60px"]{font-size:34px!important;letter-spacing:-1px!important;line-height:1.2!important}
+p.hin2,section.wrap .rv>h2.d+p{font-size:16px!important;line-height:1.6!important}
+.hin3 a,a.hb-red[style*="height: 48px"]{height:44px!important;font-size:16px!important}
+/* footer (Figma mobile footer: headline, then button, then logo + socials) */
+footer.cta{min-height:0!important;width:100%!important}
+footer.cta>div:first-child{display:flex!important;flex-direction:column!important;align-items:flex-start!important;padding:72px 24px 40px!important;gap:0!important}
+footer.cta>div:first-child>div:first-child{display:contents!important}
+footer.cta>div:first-child>div:first-child>p{order:1;text-align:left!important}
+footer.cta>div:first-child>div:nth-child(2){order:2;padding-top:16px!important;gap:6px!important}
+footer.cta>div:first-child>div:first-child>a{order:3;margin-top:36px;height:48px!important;font-size:17px!important;padding:0 16px!important}
+footer.cta p.d{font-size:40px!important;line-height:1.15!important;letter-spacing:-1px!important;max-width:none!important}
+
+footer.cta>div:last-child{padding:24px!important;flex-wrap:nowrap!important;align-items:flex-end!important}
+footer.cta>div:last-child>div:first-child img[style*="height: 44px"]{height:30px!important;width:17px!important}
+footer.cta>div:last-child>div:first-child img[style*="height: 24px"]{height:16px!important;width:80px!important}
+footer.cta>div:last-child>div:last-child{gap:12px!important}
+footer.cta .hb-glass{width:32px!important;height:32px!important}
+footer.cta .hb-glass img{width:18px!important;height:18px!important}
+/* post cards (Case studies, Creators) */
+a.xp[style*="background: #ebeff2"]{padding:16px!important;gap:12px!important}
+a.xp[style*="background: #ebeff2"] p{font-size:15px!important;line-height:22px!important}
+a.xp[style*="background: #ebeff2"] img[style*="width: 48px"]{width:40px!important;height:40px!important}
+/* Case studies */
+div[style*="gap: clamp(20px, 5vw, 80px)"]{flex-wrap:wrap;justify-content:center!important;padding:0!important;gap:16px 20px!important}
+div[style*="gap: clamp(20px, 5vw, 80px)"]>figure{order:-1;flex:1 1 100%!important;gap:14px!important}
+div[style*="gap: clamp(20px, 5vw, 80px)"] blockquote{font-size:19px!important}
+div[style*="gap: clamp(20px, 5vw, 80px)"] figcaption{font-size:15px!important}
+a.xp>div[style*="height: 300px"]{height:220px!important;padding:20px!important}
+a.xp>div[style*="height: 300px"] .d{font-size:32px!important}
+a.xp>div[style*="height: 300px"] div[style*="font-size: 16px"]{font-size:14px!important}
+a.xp>p{font-size:15px!important}
+div[style*="height: 480px"]{height:340px!important;padding:0 24px!important}
+div[style*="height: 480px"] p{font-size:28px!important}
+section.wrap>div.stack[style*="gap: 64px"]{display:none!important}
+
+}
+/* Mobile only: smaller buttons + button text */
+@media (max-width:760px){
+html body a.hb-red:not(.mcta),html body a.hb-white,html body a.hb-outline,html body button.hb-red,html body footer.cta>div:first-child>div:first-child>a{height:40px!important;min-height:40px!important;font-size:15px!important;padding:0 14px!important;gap:6px!important}
+html body a.hb-red:not(.mcta) img,html body a.hb-white img,html body a.hb-outline img,html body button.hb-red img{width:18px!important;height:18px!important}
+html body .mnav .mpanel a.mcta{font-size:15px!important;min-height:44px!important}
+html body .tbtn{font-size:15px!important;height:40px!important}
+html body .tbtn img{width:18px!important;height:18px!important}
+html body .evcta{font-size:15px!important;height:40px!important}
+html body .evcta img{width:18px!important;height:18px!important}
+html body footer.cta>div:first-child>div:nth-child(2){padding-top:0!important;gap:0!important}
+}
+/* Mobile only: sticky top nav that slides in when scrolling up */
+.sn-sp{display:none}
+@media (max-width:760px){
+html.sn-fix .sn-sp{display:block;height:var(--snh,68px)}
+html.sn-fix nav[aria-label="Main"]{position:fixed!important;top:0;left:0;right:0;z-index:60!important;background:#fff;box-shadow:0 1px 0 rgba(24,51,69,.08),0 8px 24px rgba(24,51,69,.08);transform:translateY(-110%);transition:transform .3s cubic-bezier(.2,.7,.2,1);animation:none!important}
+html.sn-fix.sn-show nav[aria-label="Main"]{transform:none}
+html.sn-fix nav[aria-label="Main"] .hb-logo img{filter:brightness(0) saturate(100%) invert(22%) sepia(76%) saturate(2865%) hue-rotate(352deg) brightness(88%)!important}
+html.sn-fix nav[aria-label="Main"] .mnav summary path{stroke:#111!important}
+}
+@media (max-width:760px) and (prefers-reduced-motion:reduce){html.sn-fix nav[aria-label="Main"]{transition:none}}
+
+@media (max-width:760px){footer.cta p.d{width:auto!important}
+div[style*="gap: clamp(20px, 5vw, 80px)"]>.tsts{order:-1;flex:1 1 100%!important}
+div[style*="gap: clamp(20px, 5vw, 80px)"] .tst{gap:14px!important}}
 </style>
 </helmet>
 <div style="width: 100%; overflow: hidden; background: #f3f5f7">
 
   <nav aria-label="Main" style="position: relative; z-index: 20; display: flex; justify-content: space-between; align-items: center; padding: 16px 40px; gap: 24px; flex-wrap: wrap">
     <a class="hb hb-logo" href="Main.dc.html" aria-label="Souls Lab home" style="display: flex; align-items: center; gap: 6px"><img src="assets/7a524262d1b5.svg" alt="" style="height: 44px; width: 25px; filter: brightness(0) saturate(100%) invert(16%) sepia(25%) saturate(1400%) hue-rotate(165deg) brightness(92%)"><img src="assets/cd6bc37e93a5.svg" alt="" style="height: 24px; width: 120px; filter: brightness(0) saturate(100%) invert(16%) sepia(25%) saturate(1400%) hue-rotate(165deg) brightness(92%)"></a>
-    <div style="display: flex; align-items: center; gap: 36px; flex-wrap: wrap">
+    <div class="dnav" style="display: flex; align-items: center; gap: 36px; flex-wrap: wrap">
       <a class="nl" href="Main.dc.html">Home</a>
       
       
@@ -118,7 +202,20 @@ nav[aria-label="Main"]{animation:navIn .8s cubic-bezier(.2,.7,.2,1) both}
       <a class="nl" href="https://www.narrativedesignthinking.com/" target="_blank" rel="noopener noreferrer"><span>Narrative Design Thinking</span> </a>
       <a class="hb hb-red" href="mailto:contact@soulslab.co" style="display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 16px; background: #bb2f26; color: #fff; font-weight: 700; font-size: 16px; text-decoration: none">Get in touch <img src="assets/baae8bb61460.svg" alt="" style="width: 20px; height: 20px"></a>
     </div>
+    <details class="mnav">
+      <summary aria-label="Menu"><svg class="mi-open" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="#183345" stroke-width="1.8"></path></svg><svg class="mi-close" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="#183345" stroke-width="1.8"></path></svg></summary>
+      <div class="mpanel">
+        <i></i><i></i><i></i><i></i>
+        <a href="Main.dc.html">Home</a>
+        <a href="Company.dc.html">About</a>
+        <a href="CaseStudies.dc.html" aria-current="page">Case studies</a>
+        <a href="PartnersCreators.dc.html">Creator partners</a>
+        <a href="https://www.narrativedesignthinking.com/" target="_blank" rel="noopener noreferrer">Narrative Design Thinking</a>
+        <a class="hb hb-red mcta" href="mailto:contact@soulslab.co">Get in touch <img src="assets/baae8bb61460.svg" alt="" style="width: 20px; height: 20px"></a>
+      </div>
+    </details>
   </nav>
+  <div class="sn-sp" aria-hidden="true"></div>
   
 <section class="wrap" style="padding-top: 110px; padding-bottom: 140px; display: flex; flex-direction: column; gap: 80px">
   <div class="rv" style="display: flex; flex-direction: column; gap: 20px"><h1 class="d hin" style="margin: 0; font-size: clamp(48px,5.4vw,82px); line-height: 1.15; font-weight: 300; letter-spacing: -2px; max-width: 1000px">Featured works</h1><p class="hin hin2" style="margin: 0; font-size: 22px; line-height: 1.5; max-width: 660px; color: #465c6a">Explore how we help emerging technology companies earn institutional trust, build strategic partnerships, and grow adoption in Vietnam.</p></div>
@@ -316,8 +413,25 @@ class Component extends DCLogic {
     } catch (e) { document.documentElement.classList.remove('rv-on'); }
   }
   rvUnmount() { try { this.rvIO && this.rvIO.disconnect(); clearTimeout(this.rvT); } catch (e) {} }
-  componentDidMount() { this.rvMount(); }
-  componentWillUnmount() { this.rvUnmount(); }
+  snMount() {
+    var self = this, root = document.documentElement, last = window.scrollY || 0;
+    this.snOn = function () {
+      var nav = document.querySelector('nav[aria-label="Main"]'); if (!nav) return;
+      var y = window.scrollY || 0, mob = window.matchMedia('(max-width: 760px)').matches;
+      if (!mob) { root.classList.remove('sn-fix', 'sn-show'); last = y; return; }
+      if (!root.classList.contains('sn-fix')) root.style.setProperty('--snh', nav.offsetHeight + 'px');
+      var h = parseFloat(getComputedStyle(root).getPropertyValue('--snh')) || 68;
+      if (y > h + 40) { root.classList.add('sn-fix'); if (y < last - 4) root.classList.add('sn-show'); else if (y > last + 4) root.classList.remove('sn-show'); }
+      else { root.classList.remove('sn-fix', 'sn-show'); }
+      if (Math.abs(y - last) > 4) last = y;
+    };
+    window.addEventListener('scroll', this.snOn, { passive: true });
+    window.addEventListener('resize', this.snOn);
+    this.snOn();
+  }
+  snUnmount() { try { window.removeEventListener('scroll', this.snOn); window.removeEventListener('resize', this.snOn); document.documentElement.classList.remove('sn-fix', 'sn-show'); } catch (e) {} }
+  componentDidMount() { this.rvMount(); this.snMount(); }
+  componentWillUnmount() { this.rvUnmount(); this.snUnmount(); }
   renderVals() { return {}; }
 }
 </script>
